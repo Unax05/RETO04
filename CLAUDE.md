@@ -68,6 +68,7 @@ Tablas definidas en el modelo relacional:
 - **Dispositivos de red (Cisco):** SSH v2 (RSA 2048), Telnet deshabilitado, gestión en VLAN 99 con ACL en líneas VTY permitiendo solo VLAN 20 y VPN.
 
 ## 6. Reglas del Equipo para Claude
+- **Diarios de seguimiento:** Antes de responder o proponer configuraciones, leer siempre los archivos de `diario/` (`joel.md`, `unax.md`, `hugo.md`, `iker.md`) para conocer el estado real de las VMs de cada integrante y detectar posibles incongruencias con este documento (IPs, puertos, usuarios, rutas). Si se detecta alguna, avisarlo antes de continuar.
 - Documentación y mensajes de commit en **español**; identificadores de código, scripts y configuración en **inglés**.
 - **Nunca** subir archivos `.env`, claves privadas ni contraseñas al repositorio.
 - Antes de proponer configuraciones, verificar que no contradicen las IPs, VLANs, rutas LVM ni reglas de firewall de este documento.
